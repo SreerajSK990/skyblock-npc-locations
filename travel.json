@@ -1,0 +1,19 @@
+{
+  "islandNames": {
+    "foraging_2": "Galatea",
+    "mining_1": "Gold Mine",
+    "garden": "The Garden"
+  },
+  "islandAliases": {
+    "hub": ["Hub Island", "SkyBlock Hub", "Minion Shop", "The Mint"],
+    "rift": ["Rift Dimension"],
+    "farming_1": ["Mushroom Desert", "The Barn"],
+    "combat_1": ["Arachne's Burrow"],
+    "crimson_isle": ["Blazing Fortress", "Dragontail Blacksmith", "Kuudra's Hollow"],
+    "foraging_2": ["Galatea"]
+  },
+  "launchPads": [],
+  "warps": [],
+  "npcFixes": [],
+  "removeNpcs": []
+}

@@ -1,8 +1,8 @@
 # Build report
 
-Built 2026-12-09T18:37:59+00:00.
+Built 2026-12-09T18:44:07+00:00.
 
-- NPCs: 781 (SkyHanni 571, wiki added 173 of 631 pages with coordinates, NEU added 37)
+- NPCs: 770 (SkyHanni 571, wiki added 162 of 631 pages with coordinates, NEU added 37)
 - Launch pads: 27
 - Warps: 50
 - Islands: 22
@@ -19,6 +19,7 @@ Built 2026-12-09T18:37:59+00:00.
 - Keran (crimson_isle): skyhanni vs wiki, 54 blocks
 - Prie (crimson_isle): skyhanni vs wiki, 57 blocks
 - Sorcerer Okron (rift): skyhanni vs wiki, 22 blocks
+- Elise (rift): skyhanni vs wiki, 60 blocks
 - Coach Jackrabbit (hub): skyhanni vs wiki, 127 blocks
 - Zarina (hub): skyhanni vs wiki, 240 blocks
 - Gavin (hub): skyhanni vs wiki, 49 blocks

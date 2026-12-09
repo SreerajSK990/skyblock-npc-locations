@@ -134,6 +134,10 @@ def display_name(name):
     return re.sub(r"\s*\((?:Rift )?NPC\)$", "", plain(name))
 
 
+def wiki_name(title):
+    return re.sub(r"\s*\([^)]*\)$", "", title).strip()
+
+
 def block(value):
     return math.floor(value)
 
@@ -276,12 +280,12 @@ def from_wiki(islands, npcs, problems):
         island = island_of(location)
         if not island:
             unresolved[location or "(no location)"] = unresolved.get(location or "(no location)", 0) + 1
-            same = npcs.find_name(title)
+            same = npcs.find_name(wiki_name(title))
             if len(same) == 1:
                 same[0]["zone"] = same[0]["zone"] or (location or "")
                 same[0]["wiki"] = same[0]["wiki"] or WIKI_PAGE + urllib.parse.quote(title.replace(" ", "_"))
             continue
-        if npcs.add(title, island, x, y, z, "wiki", zone=location or "",
+        if npcs.add(wiki_name(title), island, x, y, z, "wiki", zone=location or "",
                     wiki=WIKI_PAGE + urllib.parse.quote(title.replace(" ", "_")), edited=edited):
             added += 1
     for place, count in sorted(unresolved.items(), key=lambda item: -item[1]):

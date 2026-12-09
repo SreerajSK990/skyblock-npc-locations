@@ -30,7 +30,7 @@ jobs:
         run: python -I builder/build.py
       - name: Publish if changed
         run: |
-          if git diff --quiet -- data/npcs.json; then
+          if git diff --quiet -I '"built"' -- data/npcs.json; then
             echo "No NPC changes."
             exit 0
           fi

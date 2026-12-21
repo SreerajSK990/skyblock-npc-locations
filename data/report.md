@@ -1,6 +1,6 @@
 # Build report
 
-Built 2026-12-14T20:57:07+00:00.
+Built 2026-12-21T11:52:10+00:00.
 
 - NPCs: 765 (SkyHanni 579, wiki added 151 of 633 pages with coordinates, NEU added 35)
 - Launch pads: 27
@@ -18,7 +18,7 @@ Built 2026-12-14T20:57:07+00:00.
 - Elise (rift): skyhanni vs wiki, 60 blocks
 - Coach Jackrabbit (hub): skyhanni vs wiki, 127 blocks
 - Zarina (hub): skyhanni vs wiki, 240 blocks
-- Angler Angus (hub): skyhanni vs wiki, 41 blocks
+- Angler Angus (hub): skyhanni vs wiki, 98 blocks
 - Hunter Dennis (safari): skyhanni vs wiki, 49 blocks
 - Scrapin' Sally (mining_1): skyhanni vs wiki, 29 blocks
 - Hungry Piglin (mining_2): skyhanni vs wiki, 9 blocks

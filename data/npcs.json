@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "built": "2026-12-14T20:57:07+00:00",
+  "built": "2026-12-21T11:52:10+00:00",
   "credits": [
     "Hypixel SkyBlock Wiki (CC BY-NC-SA 3.0) https://hypixelskyblock.minecraft.wiki",
     "SkyHanni repository (MIT) https://github.com/SkyHanniStudios/SkyHanni-REPO",
@@ -782,7 +782,7 @@
     {"name": "Banker Barry", "island": "winter", "zone": "Jerry's Workshop", "x": 20, "y": 78, "z": 45, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Banker_Barry"},
     {"name": "Daan", "island": "winter", "zone": "Glacial Cave", "x": 81, "y": 80, "z": 110, "sources": ["skyhanni", "wiki"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Daan"},
     {"name": "Dirk", "island": "winter", "zone": "Glacial Cave", "x": 79, "y": 82, "z": 55, "sources": ["skyhanni", "wiki"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dirk"},
-    {"name": "Einary", "island": "winter", "zone": "Jerry's Workshop", "x": -16, "y": 77, "z": 63, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Einary"},
+    {"name": "Einary", "island": "winter", "zone": "Einary's Emporium", "x": -16, "y": 77, "z": 63, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Einary"},
     {"name": "Frosty", "island": "winter", "zone": "Jerry's Workshop", "x": -2, "y": 77, "z": 93, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Frosty"},
     {"name": "Frozen Alex", "island": "winter", "zone": "Jerry Pond", "x": -43, "y": 85, "z": -1, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Alex"},
     {"name": "Gary", "island": "winter", "zone": "Gary's Shack", "x": 54, "y": 104, "z": 56, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gary"},

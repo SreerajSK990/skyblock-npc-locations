@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "built": "2026-12-21T11:52:10+00:00",
+  "built": "2026-12-28T13:11:42+00:00",
   "credits": [
     "Hypixel SkyBlock Wiki (CC BY-NC-SA 3.0) https://hypixelskyblock.minecraft.wiki",
     "SkyHanni repository (MIT) https://github.com/SkyHanniStudios/SkyHanni-REPO",
@@ -417,6 +417,7 @@
     {"name": "Rosetta", "island": "hub", "zone": "Combat Settlement", "x": -55, "y": 70, "z": -88, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rosetta"},
     {"name": "Salesman", "island": "hub", "zone": "Village", "x": -10, "y": 72, "z": -16, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Salesman"},
     {"name": "Scoop", "island": "hub", "zone": "Mountain", "x": -53, "y": 170, "z": 70, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scoop"},
+    {"name": "Scorpius", "island": "hub", "zone": "Security Hall", "x": -8, "y": 45, "z": -115, "sources": ["wiki"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scorpius"},
     {"name": "Scorpius' Ex-Lawyer", "island": "hub", "zone": "Security Hall", "x": -12, "y": 35, "z": -105, "sources": ["wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Ex-Lawyer"},
     {"name": "Security Clerk", "island": "hub", "zone": "", "x": -23, "y": 46, "z": -111, "sources": ["skyhanni", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Security_Clerk"},
     {"name": "Security Sloth", "island": "hub", "zone": "Security Hall", "x": -13, "y": 47, "z": -121, "sources": ["skyhanni", "wiki", "neu"], "wiki": "https://hypixelskyblock.minecraft.wiki/w/Security_Sloth"},

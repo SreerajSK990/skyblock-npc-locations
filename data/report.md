@@ -1,8 +1,8 @@
 # Build report
 
-Built 2026-12-21T11:52:10+00:00.
+Built 2026-12-28T13:11:42+00:00.
 
-- NPCs: 765 (SkyHanni 579, wiki added 151 of 633 pages with coordinates, NEU added 35)
+- NPCs: 766 (SkyHanni 579, wiki added 152 of 634 pages with coordinates, NEU added 35)
 - Launch pads: 27
 - Warps: 50
 - Islands: 22
